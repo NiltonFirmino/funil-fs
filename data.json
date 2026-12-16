@@ -1,6 +1,6 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "16/12/2026 20:24 (horário de Recife, UTC-3)",
+  "atualizado_em": "16/12/2026 20:30 (horário de Recife, UTC-3)",
   "totais": {
     "abordagens": 18,
     "respostas_humanas": 4,
@@ -44,6 +44,13 @@
   ],
   "por_cidade": [
     {
+      "cidade": "Passira",
+      "abordados": 7,
+      "responderam": 2,
+      "avancaram": 2,
+      "fila": 16
+    },
+    {
       "cidade": "Feira Nova",
       "abordados": 5,
       "responderam": 0,
@@ -51,25 +58,11 @@
       "fila": 3
     },
     {
-      "cidade": "Passira",
-      "abordados": 4,
-      "responderam": 1,
-      "avancaram": 1,
-      "fila": 16
-    },
-    {
       "cidade": "Limoeiro",
       "abordados": 4,
       "responderam": 1,
       "avancaram": 1,
       "fila": 4
-    },
-    {
-      "cidade": "Não informada",
-      "abordados": 3,
-      "responderam": 1,
-      "avancaram": 1,
-      "fila": 0
     },
     {
       "cidade": "Surubim",
