@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Funil comercial FS: acompanhamento</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#1d2733;--mut:#5f6b7a;--line:#e2e7ec;--pri:#1f4e79;--pri2:#4f86b8;--acc:#c8862a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{background:var(--pri);color:#fff;padding:28px 20px}
+.wrap{max-width:1040px;margin:0 auto}
+header h1{margin:0 0 6px;font-size:26px;font-weight:650}
+header p{margin:0;opacity:.9;font-size:14px}
+main{padding:20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:0 0 18px}
+h2{margin:0 0 12px;font-size:18px;color:var(--pri)}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.card .k{font-size:13px;color:var(--mut)}
+.card .v{font-size:30px;font-weight:700;color:var(--pri);line-height:1.2}
+.card .s{font-size:12px;color:var(--mut);min-height:16px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th.l,td.l{text-align:left}
+th{color:var(--mut);font-weight:600;background:#f8fafb}
+tfoot td{font-weight:700;border-top:2px solid var(--line)}
+.chart{width:100%;height:auto;display:block}
+.grid{stroke:#e6ebf0;stroke-width:1}
+.bar{fill:var(--pri2)}
+.cota{stroke:var(--acc);stroke-width:2.5;stroke-dasharray:5 3}
+.lbl{font-size:12px;fill:var(--mut)}
+.lbl2{font-size:11px;fill:var(--acc)}
+.val{font-size:13px;font-weight:700;fill:var(--ink)}
+.legend{font-size:13px;color:var(--mut);margin:6px 0 10px}
+.legend span{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle;margin:0 4px 0 12px}
+.note{font-size:13px;color:var(--mut);margin:10px 0 0}
+footer{padding:8px 20px 28px;color:var(--mut);font-size:12px;text-align:center}
+@media (max-width:900px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:520px){.cards{grid-template-columns:repeat(2,1fr)}header h1{font-size:21px}main{padding:12px}section{padding:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Funil comercial FS: acompanhamento</h1>
+<p>Escritório FS, Passira-PE. Painel anônimo, apenas com contagens agregadas. Atualizado em 16/12/2026 20:24 (horário de Recife, UTC-3).</p>
+</div></header>
+<main class="wrap">
+<div class="cards"><div class="card"><div class="k">Abordagens enviadas</div><div class="v">18</div><div class="s">acumulado</div></div><div class="card"><div class="k">Respostas humanas</div><div class="v">4</div><div class="s">22% das abordagens</div></div><div class="card"><div class="k">Em diagnóstico</div><div class="v">2</div><div class="s">situação atual</div></div><div class="card"><div class="k">Perdidos</div><div class="v">2</div><div class="s">situação atual</div></div><div class="card"><div class="k">Clientes fechados</div><div class="v">0</div><div class="s"></div></div><div class="card"><div class="k">Fila atual</div><div class="v">29</div><div class="s">aguardando abordagem</div></div></div>
+
+<section>
+<h2>Abordagens por dia</h2>
+<div class="legend"><span style="background:var(--pri2)"></span>Abordagens enviadas<span style="background:var(--acc);height:3px"></span>Cota do dia</div>
+<svg viewBox="0 0 720 280" role="img" aria-label="Abordagens por dia" class="chart"><line x1="40" x2="704" y1="224.0" y2="224.0" class="grid"/><text x="34" y="228.0" class="lbl" text-anchor="end">0</text><line x1="40" x2="704" y1="122.0" y2="122.0" class="grid"/><text x="34" y="126.0" class="lbl" text-anchor="end">5</text><line x1="40" x2="704" y1="20.0" y2="20.0" class="grid"/><text x="34" y="24.0" class="lbl" text-anchor="end">10</text><rect x="126.7" y="162.8" width="48.0" height="61.2" rx="3" class="bar"/><text x="150.7" y="156.8" class="val" text-anchor="middle">3</text><text x="150.7" y="244" class="lbl" text-anchor="middle">14/12</text><text x="150.7" y="262" class="lbl2" text-anchor="middle">sem cota definida</text><rect x="348.0" y="122.0" width="48.0" height="102.0" rx="3" class="bar"/><text x="372.0" y="116.0" class="val" text-anchor="middle">5</text><line x1="287.9" x2="456.1" y1="122.0" y2="122.0" class="cota"/><text x="372.0" y="244" class="lbl" text-anchor="middle">15/12</text><text x="372.0" y="262" class="lbl2" text-anchor="middle">cota 5</text><rect x="569.3" y="20.0" width="48.0" height="204.0" rx="3" class="bar"/><text x="593.3" y="14.0" class="val" text-anchor="middle">10</text><line x1="509.2" x2="677.4" y1="20.0" y2="20.0" class="cota"/><text x="593.3" y="244" class="lbl" text-anchor="middle">16/12</text><text x="593.3" y="262" class="lbl2" text-anchor="middle">cota 10</text></svg>
+<div class="tw"><table><thead><tr><th class="l">Dia</th><th>Abordagens</th><th>Cota do dia</th></tr></thead><tbody><tr><td class="l">14/12/2026</td><td>3</td><td>não definida</td></tr><tr><td class="l">15/12/2026</td><td>5</td><td>5</td></tr><tr><td class="l">16/12/2026</td><td>10</td><td>10</td></tr></tbody></table></div>
+<p class="note">Pulados por número sem WhatsApp: 1 (não contam como abordagem).</p>
+<p class="note">Cotas: 15/12 e 17 a 19/12: 5; 16/12: 10; 21 a 23/12: 10; a partir de 28/12: 20. Sem envios em 24/12, 25/12, 31/12 e 01/01.</p>
+</section>
+
+<section>
+<h2>Por porte</h2>
+<div class="tw"><table><thead><tr><th class="l">Porte</th><th>Abordados</th><th>Responderam</th><th>Avançaram para diagnóstico</th></tr></thead><tbody><tr><td class="l">ME</td><td>17</td><td>4</td><td>4</td></tr><tr><td class="l">EPP</td><td>1</td><td>0</td><td>0</td></tr></tbody><tfoot><tr><td class="l">Total</td><td>18</td><td>4</td><td>4</td></tr></tfoot></table></div>
+</section>
+
+<section>
+<h2>Por cidade</h2>
+<div class="tw"><table><thead><tr><th class="l">Cidade</th><th>Abordados</th><th>Responderam</th><th>Avançaram para diagnóstico</th><th>Fila</th></tr></thead><tbody><tr><td class="l">Feira Nova</td><td>5</td><td>0</td><td>0</td><td>3</td></tr><tr><td class="l">Passira</td><td>4</td><td>1</td><td>1</td><td>16</td></tr><tr><td class="l">Limoeiro</td><td>4</td><td>1</td><td>1</td><td>4</td></tr><tr><td class="l">Não informada</td><td>3</td><td>1</td><td>1</td><td>0</td></tr><tr><td class="l">Surubim</td><td>1</td><td>1</td><td>1</td><td>3</td></tr><tr><td class="l">Orobó</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">João Alfredo</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td class="l">Cumaru</td><td>0</td><td>0</td><td>0</td><td>1</td></tr></tbody><tfoot><tr><td class="l">Total</td><td>18</td><td>4</td><td>4</td><td>29</td></tr></tfoot></table></div>
+</section>
+
+<section>
+<h2>Teste A/B de abordagem</h2>
+<div class="tw"><table><thead><tr><th class="l">Mensagem</th><th>Abordados</th><th>Respostas humanas</th><th>Avanços para diagnóstico</th><th>Taxa de resposta</th></tr></thead><tbody><tr><td class="l">Original (base)</td><td>6</td><td>2</td><td>2</td><td>33%</td></tr><tr><td class="l">Variante A</td><td>5</td><td>0</td><td>0</td><td>0%</td></tr><tr><td class="l">Variante B</td><td>4</td><td>2</td><td>2</td><td>50%</td></tr><tr><td class="l">Variante C</td><td>3</td><td>0</td><td>0</td><td>0%</td></tr></tbody></table></div>
+<p class="note">Respostas automáticas do WhatsApp Business não contam como resposta humana. O teste deve ser avaliado com pelo menos 15 envios por variante.</p>
+</section>
+</main>
+<footer>Escritório FS. Dados agregados, sem identificação de empresas ou contatos.</footer>
+</body>
+</html>

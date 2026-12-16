@@ -1,0 +1,133 @@
+{
+  "titulo": "Funil comercial FS: acompanhamento",
+  "atualizado_em": "16/12/2026 20:24 (horário de Recife, UTC-3)",
+  "totais": {
+    "abordagens": 18,
+    "respostas_humanas": 4,
+    "em_diagnostico": 2,
+    "perdidos": 2,
+    "fechados": 0,
+    "fila": 29,
+    "pulados_sem_whatsapp": 1,
+    "avancaram": 4
+  },
+  "por_dia": [
+    {
+      "data": "2026-12-14",
+      "abordagens": 3,
+      "cota": null
+    },
+    {
+      "data": "2026-12-15",
+      "abordagens": 5,
+      "cota": 5
+    },
+    {
+      "data": "2026-12-16",
+      "abordagens": 10,
+      "cota": 10
+    }
+  ],
+  "por_porte": [
+    {
+      "porte": "ME",
+      "abordados": 17,
+      "responderam": 4,
+      "avancaram": 4
+    },
+    {
+      "porte": "EPP",
+      "abordados": 1,
+      "responderam": 0,
+      "avancaram": 0
+    }
+  ],
+  "por_cidade": [
+    {
+      "cidade": "Feira Nova",
+      "abordados": 5,
+      "responderam": 0,
+      "avancaram": 0,
+      "fila": 3
+    },
+    {
+      "cidade": "Passira",
+      "abordados": 4,
+      "responderam": 1,
+      "avancaram": 1,
+      "fila": 16
+    },
+    {
+      "cidade": "Limoeiro",
+      "abordados": 4,
+      "responderam": 1,
+      "avancaram": 1,
+      "fila": 4
+    },
+    {
+      "cidade": "Não informada",
+      "abordados": 3,
+      "responderam": 1,
+      "avancaram": 1,
+      "fila": 0
+    },
+    {
+      "cidade": "Surubim",
+      "abordados": 1,
+      "responderam": 1,
+      "avancaram": 1,
+      "fila": 3
+    },
+    {
+      "cidade": "Orobó",
+      "abordados": 1,
+      "responderam": 0,
+      "avancaram": 0,
+      "fila": 0
+    },
+    {
+      "cidade": "João Alfredo",
+      "abordados": 0,
+      "responderam": 0,
+      "avancaram": 0,
+      "fila": 2
+    },
+    {
+      "cidade": "Cumaru",
+      "abordados": 0,
+      "responderam": 0,
+      "avancaram": 0,
+      "fila": 1
+    }
+  ],
+  "teste_ab": [
+    {
+      "variante": "base",
+      "abordados": 6,
+      "respostas_humanas": 2,
+      "avancos": 2
+    },
+    {
+      "variante": "A",
+      "abordados": 5,
+      "respostas_humanas": 0,
+      "avancos": 0
+    },
+    {
+      "variante": "B",
+      "abordados": 4,
+      "respostas_humanas": 2,
+      "avancos": 2
+    },
+    {
+      "variante": "C",
+      "abordados": 3,
+      "respostas_humanas": 0,
+      "avancos": 0
+    }
+  ],
+  "fila_por_porte": {
+    "ME": 23,
+    "EPP": 6
+  }
+}
