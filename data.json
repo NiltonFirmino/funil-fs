@@ -1,6 +1,6 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "16/12/2026 20:37 (horário de Recife, UTC-3)",
+  "atualizado_em": "16/12/2026 21:03 (horário de Recife, UTC-3)",
   "totais": {
     "abordagens": 18,
     "respostas_humanas": 4,
@@ -131,7 +131,7 @@
     "meta_clientes_novos": 36,
     "meta_conversao_pct": 3.0,
     "meta_viradas_mei_me": 10,
-    "ritmo_planejado_total_ciclo": 1118,
+    "ritmo_planejado_total_ciclo": 1128,
     "dia_referencia": "2026-12-16",
     "abordagens_feitas": 18,
     "abordagens_esperadas_ate_referencia": 18,
@@ -143,8 +143,8 @@
     "conversao_real_pct": 0.0,
     "cota_dia_referencia": 10,
     "feitas_dia_referencia": 10,
-    "projecao_abordagens_fim_ciclo": 1118,
-    "projecao_pct_da_meta": 93.2,
+    "projecao_abordagens_fim_ciclo": 1128,
+    "projecao_pct_da_meta": 94.0,
     "projecao_atinge_meta_em": null
   },
   "ritmo": [
@@ -174,22 +174,14 @@
     },
     {
       "data": "2026-12-17",
-      "plano": 5,
-      "real": null,
-      "acum_plano": 23,
-      "acum_real": null,
-      "situacao": "futuro"
-    },
-    {
-      "data": "2026-12-18",
-      "plano": 5,
+      "plano": 10,
       "real": null,
       "acum_plano": 28,
       "acum_real": null,
       "situacao": "futuro"
     },
     {
-      "data": "2026-12-21",
+      "data": "2026-12-18",
       "plano": 10,
       "real": null,
       "acum_plano": 38,
@@ -197,7 +189,7 @@
       "situacao": "futuro"
     },
     {
-      "data": "2026-12-22",
+      "data": "2026-12-21",
       "plano": 10,
       "real": null,
       "acum_plano": 48,
@@ -205,7 +197,7 @@
       "situacao": "futuro"
     },
     {
-      "data": "2026-12-23",
+      "data": "2026-12-22",
       "plano": 10,
       "real": null,
       "acum_plano": 58,
@@ -213,10 +205,18 @@
       "situacao": "futuro"
     },
     {
+      "data": "2026-12-23",
+      "plano": 10,
+      "real": null,
+      "acum_plano": 68,
+      "acum_real": null,
+      "situacao": "futuro"
+    },
+    {
       "data": "2026-12-28",
       "plano": 20,
       "real": null,
-      "acum_plano": 78,
+      "acum_plano": 88,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -224,7 +224,7 @@
       "data": "2026-12-29",
       "plano": 20,
       "real": null,
-      "acum_plano": 98,
+      "acum_plano": 108,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -232,7 +232,7 @@
       "data": "2026-12-30",
       "plano": 20,
       "real": null,
-      "acum_plano": 118,
+      "acum_plano": 128,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -240,7 +240,7 @@
       "data": "2027-01-04",
       "plano": 20,
       "real": null,
-      "acum_plano": 138,
+      "acum_plano": 148,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -248,7 +248,7 @@
       "data": "2027-01-05",
       "plano": 20,
       "real": null,
-      "acum_plano": 158,
+      "acum_plano": 168,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -256,7 +256,7 @@
       "data": "2027-01-06",
       "plano": 20,
       "real": null,
-      "acum_plano": 178,
+      "acum_plano": 188,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -264,7 +264,7 @@
       "data": "2027-01-07",
       "plano": 20,
       "real": null,
-      "acum_plano": 198,
+      "acum_plano": 208,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -272,7 +272,7 @@
       "data": "2027-01-08",
       "plano": 20,
       "real": null,
-      "acum_plano": 218,
+      "acum_plano": 228,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -280,7 +280,7 @@
       "data": "2027-01-11",
       "plano": 20,
       "real": null,
-      "acum_plano": 238,
+      "acum_plano": 248,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -288,7 +288,7 @@
       "data": "2027-01-12",
       "plano": 20,
       "real": null,
-      "acum_plano": 258,
+      "acum_plano": 268,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -296,7 +296,7 @@
       "data": "2027-01-13",
       "plano": 20,
       "real": null,
-      "acum_plano": 278,
+      "acum_plano": 288,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -304,7 +304,7 @@
       "data": "2027-01-14",
       "plano": 20,
       "real": null,
-      "acum_plano": 298,
+      "acum_plano": 308,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -312,7 +312,7 @@
       "data": "2027-01-15",
       "plano": 20,
       "real": null,
-      "acum_plano": 318,
+      "acum_plano": 328,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -320,7 +320,7 @@
       "data": "2027-01-18",
       "plano": 20,
       "real": null,
-      "acum_plano": 338,
+      "acum_plano": 348,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -328,7 +328,7 @@
       "data": "2027-01-19",
       "plano": 20,
       "real": null,
-      "acum_plano": 358,
+      "acum_plano": 368,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -336,7 +336,7 @@
       "data": "2027-01-20",
       "plano": 20,
       "real": null,
-      "acum_plano": 378,
+      "acum_plano": 388,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -344,7 +344,7 @@
       "data": "2027-01-21",
       "plano": 20,
       "real": null,
-      "acum_plano": 398,
+      "acum_plano": 408,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -352,7 +352,7 @@
       "data": "2027-01-22",
       "plano": 20,
       "real": null,
-      "acum_plano": 418,
+      "acum_plano": 428,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -360,7 +360,7 @@
       "data": "2027-01-25",
       "plano": 20,
       "real": null,
-      "acum_plano": 438,
+      "acum_plano": 448,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -368,7 +368,7 @@
       "data": "2027-01-26",
       "plano": 20,
       "real": null,
-      "acum_plano": 458,
+      "acum_plano": 468,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -376,7 +376,7 @@
       "data": "2027-01-27",
       "plano": 20,
       "real": null,
-      "acum_plano": 478,
+      "acum_plano": 488,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -384,7 +384,7 @@
       "data": "2027-01-28",
       "plano": 20,
       "real": null,
-      "acum_plano": 498,
+      "acum_plano": 508,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -392,7 +392,7 @@
       "data": "2027-01-29",
       "plano": 20,
       "real": null,
-      "acum_plano": 518,
+      "acum_plano": 528,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -400,7 +400,7 @@
       "data": "2027-02-01",
       "plano": 20,
       "real": null,
-      "acum_plano": 538,
+      "acum_plano": 548,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -408,7 +408,7 @@
       "data": "2027-02-02",
       "plano": 20,
       "real": null,
-      "acum_plano": 558,
+      "acum_plano": 568,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -416,7 +416,7 @@
       "data": "2027-02-03",
       "plano": 20,
       "real": null,
-      "acum_plano": 578,
+      "acum_plano": 588,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -424,7 +424,7 @@
       "data": "2027-02-04",
       "plano": 20,
       "real": null,
-      "acum_plano": 598,
+      "acum_plano": 608,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -432,7 +432,7 @@
       "data": "2027-02-05",
       "plano": 20,
       "real": null,
-      "acum_plano": 618,
+      "acum_plano": 628,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -440,7 +440,7 @@
       "data": "2027-02-08",
       "plano": 20,
       "real": null,
-      "acum_plano": 638,
+      "acum_plano": 648,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -448,7 +448,7 @@
       "data": "2027-02-09",
       "plano": 20,
       "real": null,
-      "acum_plano": 658,
+      "acum_plano": 668,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -456,7 +456,7 @@
       "data": "2027-02-10",
       "plano": 20,
       "real": null,
-      "acum_plano": 678,
+      "acum_plano": 688,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -464,7 +464,7 @@
       "data": "2027-02-11",
       "plano": 20,
       "real": null,
-      "acum_plano": 698,
+      "acum_plano": 708,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -472,7 +472,7 @@
       "data": "2027-02-12",
       "plano": 20,
       "real": null,
-      "acum_plano": 718,
+      "acum_plano": 728,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -480,7 +480,7 @@
       "data": "2027-02-15",
       "plano": 20,
       "real": null,
-      "acum_plano": 738,
+      "acum_plano": 748,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -488,7 +488,7 @@
       "data": "2027-02-16",
       "plano": 20,
       "real": null,
-      "acum_plano": 758,
+      "acum_plano": 768,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -496,7 +496,7 @@
       "data": "2027-02-17",
       "plano": 20,
       "real": null,
-      "acum_plano": 778,
+      "acum_plano": 788,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -504,7 +504,7 @@
       "data": "2027-02-18",
       "plano": 20,
       "real": null,
-      "acum_plano": 798,
+      "acum_plano": 808,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -512,7 +512,7 @@
       "data": "2027-02-19",
       "plano": 20,
       "real": null,
-      "acum_plano": 818,
+      "acum_plano": 828,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -520,7 +520,7 @@
       "data": "2027-02-22",
       "plano": 20,
       "real": null,
-      "acum_plano": 838,
+      "acum_plano": 848,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -528,7 +528,7 @@
       "data": "2027-02-23",
       "plano": 20,
       "real": null,
-      "acum_plano": 858,
+      "acum_plano": 868,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -536,7 +536,7 @@
       "data": "2027-02-24",
       "plano": 20,
       "real": null,
-      "acum_plano": 878,
+      "acum_plano": 888,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -544,7 +544,7 @@
       "data": "2027-02-25",
       "plano": 20,
       "real": null,
-      "acum_plano": 898,
+      "acum_plano": 908,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -552,7 +552,7 @@
       "data": "2027-02-26",
       "plano": 20,
       "real": null,
-      "acum_plano": 918,
+      "acum_plano": 928,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -560,7 +560,7 @@
       "data": "2027-03-01",
       "plano": 20,
       "real": null,
-      "acum_plano": 938,
+      "acum_plano": 948,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -568,7 +568,7 @@
       "data": "2027-03-02",
       "plano": 20,
       "real": null,
-      "acum_plano": 958,
+      "acum_plano": 968,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -576,7 +576,7 @@
       "data": "2027-03-03",
       "plano": 20,
       "real": null,
-      "acum_plano": 978,
+      "acum_plano": 988,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -584,7 +584,7 @@
       "data": "2027-03-04",
       "plano": 20,
       "real": null,
-      "acum_plano": 998,
+      "acum_plano": 1008,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -592,7 +592,7 @@
       "data": "2027-03-05",
       "plano": 20,
       "real": null,
-      "acum_plano": 1018,
+      "acum_plano": 1028,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -600,7 +600,7 @@
       "data": "2027-03-08",
       "plano": 20,
       "real": null,
-      "acum_plano": 1038,
+      "acum_plano": 1048,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -608,7 +608,7 @@
       "data": "2027-03-09",
       "plano": 20,
       "real": null,
-      "acum_plano": 1058,
+      "acum_plano": 1068,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -616,7 +616,7 @@
       "data": "2027-03-10",
       "plano": 20,
       "real": null,
-      "acum_plano": 1078,
+      "acum_plano": 1088,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -624,7 +624,7 @@
       "data": "2027-03-11",
       "plano": 20,
       "real": null,
-      "acum_plano": 1098,
+      "acum_plano": 1108,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -632,7 +632,7 @@
       "data": "2027-03-12",
       "plano": 20,
       "real": null,
-      "acum_plano": 1118,
+      "acum_plano": 1128,
       "acum_real": null,
       "situacao": "futuro"
     }
