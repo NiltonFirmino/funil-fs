@@ -1,15 +1,15 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "17/12/2026 08:03 (horário de Recife, UTC-3)",
+  "atualizado_em": "17/12/2026 18:37 (horário de Recife, UTC-3)",
   "totais": {
-    "abordagens": 18,
-    "respostas_humanas": 4,
-    "em_diagnostico": 2,
-    "perdidos": 2,
+    "abordagens": 30,
+    "respostas_humanas": 7,
+    "em_diagnostico": 3,
+    "perdidos": 3,
     "fechados": 0,
-    "fila": 53,
+    "fila": 40,
     "pulados_sem_whatsapp": 1,
-    "avancaram": 4
+    "avancaram": 7
   },
   "por_dia": [
     {
@@ -29,52 +29,59 @@
     },
     {
       "data": "2026-12-17",
-      "abordagens": 0,
+      "abordagens": 12,
       "cota": 12
     }
   ],
   "por_porte": [
     {
       "porte": "ME",
-      "abordados": 17,
-      "responderam": 4,
-      "avancaram": 4
+      "abordados": 28,
+      "responderam": 6,
+      "avancaram": 6
     },
     {
       "porte": "EPP",
-      "abordados": 1,
-      "responderam": 0,
-      "avancaram": 0
+      "abordados": 2,
+      "responderam": 1,
+      "avancaram": 1
     }
   ],
   "por_cidade": [
     {
       "cidade": "Passira",
-      "abordados": 7,
-      "responderam": 2,
-      "avancaram": 2,
-      "fila": 17
+      "abordados": 12,
+      "responderam": 5,
+      "avancaram": 5,
+      "fila": 12
     },
     {
       "cidade": "Feira Nova",
-      "abordados": 5,
+      "abordados": 7,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 5
+      "fila": 3
     },
     {
       "cidade": "Limoeiro",
       "abordados": 4,
       "responderam": 1,
       "avancaram": 1,
-      "fila": 12
+      "fila": 11
     },
     {
       "cidade": "Surubim",
-      "abordados": 1,
+      "abordados": 4,
       "responderam": 1,
       "avancaram": 1,
-      "fila": 9
+      "fila": 6
+    },
+    {
+      "cidade": "João Alfredo",
+      "abordados": 1,
+      "responderam": 0,
+      "avancaram": 0,
+      "fila": 3
     },
     {
       "cidade": "Orobó",
@@ -84,11 +91,11 @@
       "fila": 2
     },
     {
-      "cidade": "João Alfredo",
-      "abordados": 0,
+      "cidade": "Cumaru",
+      "abordados": 1,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 4
+      "fila": 0
     },
     {
       "cidade": "Bom Jardim",
@@ -96,13 +103,6 @@
       "responderam": 0,
       "avancaram": 0,
       "fila": 2
-    },
-    {
-      "cidade": "Cumaru",
-      "abordados": 0,
-      "responderam": 0,
-      "avancaram": 0,
-      "fila": 1
     },
     {
       "cidade": "Glória do Goitá",
@@ -121,26 +121,26 @@
     },
     {
       "variante": "A",
-      "abordados": 5,
-      "respostas_humanas": 0,
-      "avancos": 0
+      "abordados": 9,
+      "respostas_humanas": 1,
+      "avancos": 1
     },
     {
       "variante": "B",
-      "abordados": 4,
-      "respostas_humanas": 2,
-      "avancos": 2
+      "abordados": 8,
+      "respostas_humanas": 4,
+      "avancos": 4
     },
     {
       "variante": "C",
-      "abordados": 3,
+      "abordados": 7,
       "respostas_humanas": 0,
       "avancos": 0
     }
   ],
   "fila_por_porte": {
-    "ME": 41,
-    "EPP": 12
+    "EPP": 11,
+    "ME": 29
   },
   "meta_andamento": {
     "periodo_inicio": "2026-12-14",
@@ -152,18 +152,18 @@
     "meta_viradas_mei_me": 10,
     "ritmo_planejado_total_ciclo": 1130,
     "dia_referencia": "2026-12-17",
-    "abordagens_feitas": 18,
+    "abordagens_feitas": 30,
     "abordagens_esperadas_ate_referencia": 30,
-    "pct_do_esperado": 60.0,
-    "pct_da_meta_trimestral": 1.5,
-    "situacao_abordagens": "abaixo do ritmo",
+    "pct_do_esperado": 100.0,
+    "pct_da_meta_trimestral": 2.5,
+    "situacao_abordagens": "no ritmo",
     "clientes_fechados": 0,
     "pct_meta_clientes": 0.0,
     "conversao_real_pct": 0.0,
     "cota_dia_referencia": 12,
-    "feitas_dia_referencia": 0,
-    "projecao_abordagens_fim_ciclo": 1118,
-    "projecao_pct_da_meta": 93.2,
+    "feitas_dia_referencia": 12,
+    "projecao_abordagens_fim_ciclo": 1130,
+    "projecao_pct_da_meta": 94.2,
     "projecao_atinge_meta_em": null
   },
   "ritmo": [
@@ -194,9 +194,9 @@
     {
       "data": "2026-12-17",
       "plano": 12,
-      "real": 0,
+      "real": 12,
       "acum_plano": 30,
-      "acum_real": 18,
+      "acum_real": 30,
       "situacao": "referencia"
     },
     {
@@ -662,8 +662,8 @@
       "perfil": 1987,
       "excluidas_clientes": 1,
       "disponiveis": 1986,
-      "abordadas": 1,
-      "fila": 9,
+      "abordadas": 4,
+      "fila": 6,
       "restam": 1976
     },
     {
@@ -672,8 +672,8 @@
       "excluidas_clientes": 4,
       "disponiveis": 1758,
       "abordadas": 4,
-      "fila": 12,
-      "restam": 1742
+      "fila": 11,
+      "restam": 1743
     },
     {
       "cidade": "Bom Jardim",
@@ -689,8 +689,8 @@
       "perfil": 468,
       "excluidas_clientes": 1,
       "disponiveis": 467,
-      "abordadas": 0,
-      "fila": 4,
+      "abordadas": 1,
+      "fila": 3,
       "restam": 463
     },
     {
@@ -707,8 +707,8 @@
       "perfil": 426,
       "excluidas_clientes": 1,
       "disponiveis": 425,
-      "abordadas": 5,
-      "fila": 5,
+      "abordadas": 7,
+      "fila": 3,
       "restam": 415
     },
     {
@@ -734,8 +734,8 @@
       "perfil": 354,
       "excluidas_clientes": 69,
       "disponiveis": 285,
-      "abordadas": 7,
-      "fila": 17,
+      "abordadas": 12,
+      "fila": 12,
       "restam": 261
     },
     {
@@ -743,8 +743,8 @@
       "perfil": 145,
       "excluidas_clientes": 3,
       "disponiveis": 142,
-      "abordadas": 0,
-      "fila": 1,
+      "abordadas": 1,
+      "fila": 0,
       "restam": 141
     },
     {
