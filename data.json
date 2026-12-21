@@ -1,15 +1,15 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "21/12/2026 08:22 (horário de Recife, UTC-3)",
+  "atualizado_em": "21/12/2026 18:33 (horário de Recife, UTC-3)",
   "totais": {
-    "abordagens": 44,
-    "respostas_humanas": 10,
-    "em_diagnostico": 5,
+    "abordagens": 58,
+    "respostas_humanas": 13,
+    "em_diagnostico": 6,
     "perdidos": 4,
     "fechados": 0,
-    "fila": 64,
+    "fila": 49,
     "pulados_sem_whatsapp": 1,
-    "avancaram": 9
+    "avancaram": 12
   },
   "por_dia": [
     {
@@ -49,20 +49,20 @@
     },
     {
       "data": "2026-12-21",
-      "abordagens": 1,
+      "abordagens": 15,
       "cota": 15
     }
   ],
   "por_porte": [
     {
       "porte": "ME",
-      "abordados": 37,
-      "responderam": 9,
-      "avancaram": 8
+      "abordados": 47,
+      "responderam": 12,
+      "avancaram": 11
     },
     {
       "porte": "EPP",
-      "abordados": 7,
+      "abordados": 11,
       "responderam": 1,
       "avancaram": 1
     }
@@ -76,31 +76,31 @@
       "fila": 0
     },
     {
-      "cidade": "Feira Nova",
-      "abordados": 8,
+      "cidade": "Limoeiro",
+      "abordados": 14,
       "responderam": 1,
       "avancaram": 1,
-      "fila": 4
+      "fila": 9
     },
     {
-      "cidade": "Limoeiro",
-      "abordados": 5,
-      "responderam": 1,
-      "avancaram": 1,
-      "fila": 19
+      "cidade": "Feira Nova",
+      "abordados": 10,
+      "responderam": 2,
+      "avancaram": 2,
+      "fila": 2
     },
     {
       "cidade": "Surubim",
-      "abordados": 4,
-      "responderam": 1,
-      "avancaram": 1,
-      "fila": 19
+      "abordados": 7,
+      "responderam": 2,
+      "avancaram": 2,
+      "fila": 16
     },
     {
       "cidade": "João Alfredo",
       "abordados": 2,
-      "responderam": 0,
-      "avancaram": 0,
+      "responderam": 1,
+      "avancaram": 1,
       "fila": 6
     },
     {
@@ -141,26 +141,26 @@
     },
     {
       "variante": "A",
-      "abordados": 14,
-      "respostas_humanas": 3,
-      "avancos": 2
+      "abordados": 18,
+      "respostas_humanas": 4,
+      "avancos": 3
     },
     {
       "variante": "B",
-      "abordados": 12,
-      "respostas_humanas": 5,
-      "avancos": 5
+      "abordados": 18,
+      "respostas_humanas": 6,
+      "avancos": 6
     },
     {
       "variante": "C",
-      "abordados": 12,
-      "respostas_humanas": 0,
-      "avancos": 0
+      "abordados": 16,
+      "respostas_humanas": 1,
+      "avancos": 1
     }
   ],
   "fila_por_porte": {
-    "ME": 54,
-    "EPP": 10
+    "ME": 43,
+    "EPP": 6
   },
   "meta_andamento": {
     "periodo_inicio": "2026-12-14",
@@ -172,18 +172,18 @@
     "meta_viradas_mei_me": 10,
     "ritmo_planejado_total_ciclo": 1139,
     "dia_referencia": "2026-12-21",
-    "abordagens_feitas": 44,
+    "abordagens_feitas": 58,
     "abordagens_esperadas_ate_referencia": 59,
-    "pct_do_esperado": 74.6,
-    "pct_da_meta_trimestral": 3.7,
-    "situacao_abordagens": "abaixo do ritmo",
+    "pct_do_esperado": 98.3,
+    "pct_da_meta_trimestral": 4.8,
+    "situacao_abordagens": "no ritmo",
     "clientes_fechados": 0,
     "pct_meta_clientes": 0.0,
     "conversao_real_pct": 0.0,
     "cota_dia_referencia": 15,
-    "feitas_dia_referencia": 1,
-    "projecao_abordagens_fim_ciclo": 1124,
-    "projecao_pct_da_meta": 93.7,
+    "feitas_dia_referencia": 15,
+    "projecao_abordagens_fim_ciclo": 1138,
+    "projecao_pct_da_meta": 94.8,
     "projecao_atinge_meta_em": null
   },
   "ritmo": [
@@ -230,9 +230,9 @@
     {
       "data": "2026-12-21",
       "plano": 15,
-      "real": 1,
+      "real": 15,
       "acum_plano": 59,
-      "acum_real": 44,
+      "acum_real": 58,
       "situacao": "referencia"
     },
     {
@@ -682,8 +682,8 @@
       "perfil": 1987,
       "excluidas_clientes": 1,
       "disponiveis": 1986,
-      "abordadas": 4,
-      "fila": 19,
+      "abordadas": 7,
+      "fila": 16,
       "restam": 1963
     },
     {
@@ -691,9 +691,9 @@
       "perfil": 1762,
       "excluidas_clientes": 4,
       "disponiveis": 1758,
-      "abordadas": 5,
-      "fila": 19,
-      "restam": 1734
+      "abordadas": 14,
+      "fila": 9,
+      "restam": 1735
     },
     {
       "cidade": "Bom Jardim",
@@ -727,8 +727,8 @@
       "perfil": 426,
       "excluidas_clientes": 1,
       "disponiveis": 425,
-      "abordadas": 8,
-      "fila": 4,
+      "abordadas": 10,
+      "fila": 2,
       "restam": 413
     },
     {
