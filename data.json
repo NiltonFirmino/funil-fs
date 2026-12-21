@@ -1,13 +1,13 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "18/12/2026 18:35 (horário de Recife, UTC-3)",
+  "atualizado_em": "21/12/2026 08:22 (horário de Recife, UTC-3)",
   "totais": {
-    "abordagens": 43,
+    "abordagens": 44,
     "respostas_humanas": 10,
     "em_diagnostico": 5,
     "perdidos": 4,
     "fechados": 0,
-    "fila": 47,
+    "fila": 64,
     "pulados_sem_whatsapp": 1,
     "avancaram": 9
   },
@@ -36,12 +36,27 @@
       "data": "2026-12-18",
       "abordagens": 13,
       "cota": 14
+    },
+    {
+      "data": "2026-12-19",
+      "abordagens": 0,
+      "cota": null
+    },
+    {
+      "data": "2026-12-20",
+      "abordagens": 0,
+      "cota": null
+    },
+    {
+      "data": "2026-12-21",
+      "abordagens": 1,
+      "cota": 15
     }
   ],
   "por_porte": [
     {
       "porte": "ME",
-      "abordados": 36,
+      "abordados": 37,
       "responderam": 9,
       "avancaram": 8
     },
@@ -58,42 +73,42 @@
       "abordados": 23,
       "responderam": 7,
       "avancaram": 6,
-      "fila": 1
+      "fila": 0
     },
     {
       "cidade": "Feira Nova",
       "abordados": 8,
       "responderam": 1,
       "avancaram": 1,
-      "fila": 3
+      "fila": 4
     },
     {
       "cidade": "Limoeiro",
       "abordados": 5,
       "responderam": 1,
       "avancaram": 1,
-      "fila": 14
+      "fila": 19
     },
     {
       "cidade": "Surubim",
       "abordados": 4,
       "responderam": 1,
       "avancaram": 1,
-      "fila": 14
+      "fila": 19
     },
     {
       "cidade": "João Alfredo",
-      "abordados": 1,
+      "abordados": 2,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 5
+      "fila": 6
     },
     {
       "cidade": "Orobó",
       "abordados": 1,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 3
+      "fila": 5
     },
     {
       "cidade": "Cumaru",
@@ -103,18 +118,18 @@
       "fila": 0
     },
     {
-      "cidade": "Bom Jardim",
-      "abordados": 0,
-      "responderam": 0,
-      "avancaram": 0,
-      "fila": 4
-    },
-    {
       "cidade": "Glória do Goitá",
       "abordados": 0,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 3
+      "fila": 6
+    },
+    {
+      "cidade": "Bom Jardim",
+      "abordados": 0,
+      "responderam": 0,
+      "avancaram": 0,
+      "fila": 5
     }
   ],
   "teste_ab": [
@@ -126,7 +141,7 @@
     },
     {
       "variante": "A",
-      "abordados": 13,
+      "abordados": 14,
       "respostas_humanas": 3,
       "avancos": 2
     },
@@ -144,8 +159,8 @@
     }
   ],
   "fila_por_porte": {
-    "ME": 39,
-    "EPP": 8
+    "ME": 54,
+    "EPP": 10
   },
   "meta_andamento": {
     "periodo_inicio": "2026-12-14",
@@ -155,20 +170,20 @@
     "meta_clientes_novos": 36,
     "meta_conversao_pct": 3.0,
     "meta_viradas_mei_me": 10,
-    "ritmo_planejado_total_ciclo": 1134,
-    "dia_referencia": "2026-12-18",
-    "abordagens_feitas": 43,
-    "abordagens_esperadas_ate_referencia": 44,
-    "pct_do_esperado": 97.7,
-    "pct_da_meta_trimestral": 3.6,
-    "situacao_abordagens": "no ritmo",
+    "ritmo_planejado_total_ciclo": 1139,
+    "dia_referencia": "2026-12-21",
+    "abordagens_feitas": 44,
+    "abordagens_esperadas_ate_referencia": 59,
+    "pct_do_esperado": 74.6,
+    "pct_da_meta_trimestral": 3.7,
+    "situacao_abordagens": "abaixo do ritmo",
     "clientes_fechados": 0,
     "pct_meta_clientes": 0.0,
     "conversao_real_pct": 0.0,
-    "cota_dia_referencia": 14,
-    "feitas_dia_referencia": 13,
-    "projecao_abordagens_fim_ciclo": 1133,
-    "projecao_pct_da_meta": 94.4,
+    "cota_dia_referencia": 15,
+    "feitas_dia_referencia": 1,
+    "projecao_abordagens_fim_ciclo": 1124,
+    "projecao_pct_da_meta": 93.7,
     "projecao_atinge_meta_em": null
   },
   "ritmo": [
@@ -210,21 +225,21 @@
       "real": 13,
       "acum_plano": 44,
       "acum_real": 43,
-      "situacao": "referencia"
+      "situacao": "passado"
     },
     {
       "data": "2026-12-21",
-      "plano": 10,
-      "real": null,
-      "acum_plano": 54,
-      "acum_real": null,
-      "situacao": "futuro"
+      "plano": 15,
+      "real": 1,
+      "acum_plano": 59,
+      "acum_real": 44,
+      "situacao": "referencia"
     },
     {
       "data": "2026-12-22",
       "plano": 10,
       "real": null,
-      "acum_plano": 64,
+      "acum_plano": 69,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -232,7 +247,7 @@
       "data": "2026-12-23",
       "plano": 10,
       "real": null,
-      "acum_plano": 74,
+      "acum_plano": 79,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -240,7 +255,7 @@
       "data": "2026-12-28",
       "plano": 20,
       "real": null,
-      "acum_plano": 94,
+      "acum_plano": 99,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -248,7 +263,7 @@
       "data": "2026-12-29",
       "plano": 20,
       "real": null,
-      "acum_plano": 114,
+      "acum_plano": 119,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -256,7 +271,7 @@
       "data": "2026-12-30",
       "plano": 20,
       "real": null,
-      "acum_plano": 134,
+      "acum_plano": 139,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -264,7 +279,7 @@
       "data": "2027-01-04",
       "plano": 20,
       "real": null,
-      "acum_plano": 154,
+      "acum_plano": 159,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -272,7 +287,7 @@
       "data": "2027-01-05",
       "plano": 20,
       "real": null,
-      "acum_plano": 174,
+      "acum_plano": 179,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -280,7 +295,7 @@
       "data": "2027-01-06",
       "plano": 20,
       "real": null,
-      "acum_plano": 194,
+      "acum_plano": 199,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -288,7 +303,7 @@
       "data": "2027-01-07",
       "plano": 20,
       "real": null,
-      "acum_plano": 214,
+      "acum_plano": 219,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -296,7 +311,7 @@
       "data": "2027-01-08",
       "plano": 20,
       "real": null,
-      "acum_plano": 234,
+      "acum_plano": 239,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -304,7 +319,7 @@
       "data": "2027-01-11",
       "plano": 20,
       "real": null,
-      "acum_plano": 254,
+      "acum_plano": 259,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -312,7 +327,7 @@
       "data": "2027-01-12",
       "plano": 20,
       "real": null,
-      "acum_plano": 274,
+      "acum_plano": 279,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -320,7 +335,7 @@
       "data": "2027-01-13",
       "plano": 20,
       "real": null,
-      "acum_plano": 294,
+      "acum_plano": 299,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -328,7 +343,7 @@
       "data": "2027-01-14",
       "plano": 20,
       "real": null,
-      "acum_plano": 314,
+      "acum_plano": 319,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -336,7 +351,7 @@
       "data": "2027-01-15",
       "plano": 20,
       "real": null,
-      "acum_plano": 334,
+      "acum_plano": 339,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -344,7 +359,7 @@
       "data": "2027-01-18",
       "plano": 20,
       "real": null,
-      "acum_plano": 354,
+      "acum_plano": 359,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -352,7 +367,7 @@
       "data": "2027-01-19",
       "plano": 20,
       "real": null,
-      "acum_plano": 374,
+      "acum_plano": 379,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -360,7 +375,7 @@
       "data": "2027-01-20",
       "plano": 20,
       "real": null,
-      "acum_plano": 394,
+      "acum_plano": 399,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -368,7 +383,7 @@
       "data": "2027-01-21",
       "plano": 20,
       "real": null,
-      "acum_plano": 414,
+      "acum_plano": 419,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -376,7 +391,7 @@
       "data": "2027-01-22",
       "plano": 20,
       "real": null,
-      "acum_plano": 434,
+      "acum_plano": 439,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -384,7 +399,7 @@
       "data": "2027-01-25",
       "plano": 20,
       "real": null,
-      "acum_plano": 454,
+      "acum_plano": 459,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -392,7 +407,7 @@
       "data": "2027-01-26",
       "plano": 20,
       "real": null,
-      "acum_plano": 474,
+      "acum_plano": 479,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -400,7 +415,7 @@
       "data": "2027-01-27",
       "plano": 20,
       "real": null,
-      "acum_plano": 494,
+      "acum_plano": 499,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -408,7 +423,7 @@
       "data": "2027-01-28",
       "plano": 20,
       "real": null,
-      "acum_plano": 514,
+      "acum_plano": 519,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -416,7 +431,7 @@
       "data": "2027-01-29",
       "plano": 20,
       "real": null,
-      "acum_plano": 534,
+      "acum_plano": 539,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -424,7 +439,7 @@
       "data": "2027-02-01",
       "plano": 20,
       "real": null,
-      "acum_plano": 554,
+      "acum_plano": 559,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -432,7 +447,7 @@
       "data": "2027-02-02",
       "plano": 20,
       "real": null,
-      "acum_plano": 574,
+      "acum_plano": 579,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -440,7 +455,7 @@
       "data": "2027-02-03",
       "plano": 20,
       "real": null,
-      "acum_plano": 594,
+      "acum_plano": 599,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -448,7 +463,7 @@
       "data": "2027-02-04",
       "plano": 20,
       "real": null,
-      "acum_plano": 614,
+      "acum_plano": 619,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -456,7 +471,7 @@
       "data": "2027-02-05",
       "plano": 20,
       "real": null,
-      "acum_plano": 634,
+      "acum_plano": 639,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -464,7 +479,7 @@
       "data": "2027-02-08",
       "plano": 20,
       "real": null,
-      "acum_plano": 654,
+      "acum_plano": 659,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -472,7 +487,7 @@
       "data": "2027-02-09",
       "plano": 20,
       "real": null,
-      "acum_plano": 674,
+      "acum_plano": 679,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -480,7 +495,7 @@
       "data": "2027-02-10",
       "plano": 20,
       "real": null,
-      "acum_plano": 694,
+      "acum_plano": 699,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -488,7 +503,7 @@
       "data": "2027-02-11",
       "plano": 20,
       "real": null,
-      "acum_plano": 714,
+      "acum_plano": 719,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -496,7 +511,7 @@
       "data": "2027-02-12",
       "plano": 20,
       "real": null,
-      "acum_plano": 734,
+      "acum_plano": 739,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -504,7 +519,7 @@
       "data": "2027-02-15",
       "plano": 20,
       "real": null,
-      "acum_plano": 754,
+      "acum_plano": 759,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -512,7 +527,7 @@
       "data": "2027-02-16",
       "plano": 20,
       "real": null,
-      "acum_plano": 774,
+      "acum_plano": 779,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -520,7 +535,7 @@
       "data": "2027-02-17",
       "plano": 20,
       "real": null,
-      "acum_plano": 794,
+      "acum_plano": 799,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -528,7 +543,7 @@
       "data": "2027-02-18",
       "plano": 20,
       "real": null,
-      "acum_plano": 814,
+      "acum_plano": 819,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -536,7 +551,7 @@
       "data": "2027-02-19",
       "plano": 20,
       "real": null,
-      "acum_plano": 834,
+      "acum_plano": 839,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -544,7 +559,7 @@
       "data": "2027-02-22",
       "plano": 20,
       "real": null,
-      "acum_plano": 854,
+      "acum_plano": 859,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -552,7 +567,7 @@
       "data": "2027-02-23",
       "plano": 20,
       "real": null,
-      "acum_plano": 874,
+      "acum_plano": 879,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -560,7 +575,7 @@
       "data": "2027-02-24",
       "plano": 20,
       "real": null,
-      "acum_plano": 894,
+      "acum_plano": 899,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -568,7 +583,7 @@
       "data": "2027-02-25",
       "plano": 20,
       "real": null,
-      "acum_plano": 914,
+      "acum_plano": 919,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -576,7 +591,7 @@
       "data": "2027-02-26",
       "plano": 20,
       "real": null,
-      "acum_plano": 934,
+      "acum_plano": 939,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -584,7 +599,7 @@
       "data": "2027-03-01",
       "plano": 20,
       "real": null,
-      "acum_plano": 954,
+      "acum_plano": 959,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -592,7 +607,7 @@
       "data": "2027-03-02",
       "plano": 20,
       "real": null,
-      "acum_plano": 974,
+      "acum_plano": 979,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -600,7 +615,7 @@
       "data": "2027-03-03",
       "plano": 20,
       "real": null,
-      "acum_plano": 994,
+      "acum_plano": 999,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -608,7 +623,7 @@
       "data": "2027-03-04",
       "plano": 20,
       "real": null,
-      "acum_plano": 1014,
+      "acum_plano": 1019,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -616,7 +631,7 @@
       "data": "2027-03-05",
       "plano": 20,
       "real": null,
-      "acum_plano": 1034,
+      "acum_plano": 1039,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -624,7 +639,7 @@
       "data": "2027-03-08",
       "plano": 20,
       "real": null,
-      "acum_plano": 1054,
+      "acum_plano": 1059,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -632,7 +647,7 @@
       "data": "2027-03-09",
       "plano": 20,
       "real": null,
-      "acum_plano": 1074,
+      "acum_plano": 1079,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -640,7 +655,7 @@
       "data": "2027-03-10",
       "plano": 20,
       "real": null,
-      "acum_plano": 1094,
+      "acum_plano": 1099,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -648,7 +663,7 @@
       "data": "2027-03-11",
       "plano": 20,
       "real": null,
-      "acum_plano": 1114,
+      "acum_plano": 1119,
       "acum_real": null,
       "situacao": "futuro"
     },
@@ -656,7 +671,7 @@
       "data": "2027-03-12",
       "plano": 20,
       "real": null,
-      "acum_plano": 1134,
+      "acum_plano": 1139,
       "acum_real": null,
       "situacao": "futuro"
     }
@@ -668,8 +683,8 @@
       "excluidas_clientes": 1,
       "disponiveis": 1986,
       "abordadas": 4,
-      "fila": 14,
-      "restam": 1968
+      "fila": 19,
+      "restam": 1963
     },
     {
       "cidade": "Limoeiro",
@@ -677,8 +692,8 @@
       "excluidas_clientes": 4,
       "disponiveis": 1758,
       "abordadas": 5,
-      "fila": 14,
-      "restam": 1739
+      "fila": 19,
+      "restam": 1734
     },
     {
       "cidade": "Bom Jardim",
@@ -686,17 +701,17 @@
       "excluidas_clientes": 0,
       "disponiveis": 517,
       "abordadas": 0,
-      "fila": 4,
-      "restam": 513
+      "fila": 5,
+      "restam": 512
     },
     {
       "cidade": "João Alfredo",
       "perfil": 468,
       "excluidas_clientes": 1,
       "disponiveis": 467,
-      "abordadas": 1,
-      "fila": 5,
-      "restam": 461
+      "abordadas": 2,
+      "fila": 6,
+      "restam": 459
     },
     {
       "cidade": "Glória do Goitá",
@@ -704,8 +719,8 @@
       "excluidas_clientes": 1,
       "disponiveis": 431,
       "abordadas": 0,
-      "fila": 3,
-      "restam": 428
+      "fila": 6,
+      "restam": 425
     },
     {
       "cidade": "Feira Nova",
@@ -713,8 +728,8 @@
       "excluidas_clientes": 1,
       "disponiveis": 425,
       "abordadas": 8,
-      "fila": 3,
-      "restam": 414
+      "fila": 4,
+      "restam": 413
     },
     {
       "cidade": "Orobó",
@@ -722,8 +737,8 @@
       "excluidas_clientes": 0,
       "disponiveis": 337,
       "abordadas": 1,
-      "fila": 3,
-      "restam": 333
+      "fila": 5,
+      "restam": 331
     },
     {
       "cidade": "Lagoa de Itaenga",
@@ -740,8 +755,8 @@
       "excluidas_clientes": 69,
       "disponiveis": 285,
       "abordadas": 23,
-      "fila": 1,
-      "restam": 261
+      "fila": 0,
+      "restam": 262
     },
     {
       "cidade": "Cumaru",
