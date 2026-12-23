@@ -1,15 +1,15 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "22/12/2026 18:34 (horário de Recife, UTC-3)",
+  "atualizado_em": "23/12/2026 18:33 (horário de Recife, UTC-3)",
   "totais": {
-    "abordagens": 74,
-    "respostas_humanas": 16,
-    "em_diagnostico": 7,
+    "abordagens": 90,
+    "respostas_humanas": 19,
+    "em_diagnostico": 9,
     "perdidos": 5,
     "fechados": 0,
     "fila": 20,
     "pulados_sem_whatsapp": 1,
-    "avancaram": 13
+    "avancaram": 16
   },
   "por_dia": [
     {
@@ -56,18 +56,23 @@
       "data": "2026-12-22",
       "abordagens": 16,
       "cota": 10
+    },
+    {
+      "data": "2026-12-23",
+      "abordagens": 16,
+      "cota": 10
     }
   ],
   "por_porte": [
     {
       "porte": "ME",
-      "abordados": 60,
-      "responderam": 14,
-      "avancaram": 12
+      "abordados": 75,
+      "responderam": 17,
+      "avancaram": 15
     },
     {
       "porte": "EPP",
-      "abordados": 14,
+      "abordados": 15,
       "responderam": 2,
       "avancaram": 1
     }
@@ -82,9 +87,16 @@
     },
     {
       "cidade": "Limoeiro",
-      "abordados": 18,
+      "abordados": 20,
       "responderam": 1,
       "avancaram": 1,
+      "fila": 4
+    },
+    {
+      "cidade": "Surubim",
+      "abordados": 18,
+      "responderam": 4,
+      "avancaram": 4,
       "fila": 5
     },
     {
@@ -95,59 +107,52 @@
       "fila": 3
     },
     {
-      "cidade": "Surubim",
-      "abordados": 10,
-      "responderam": 2,
-      "avancaram": 2,
-      "fila": 1
-    },
-    {
       "cidade": "João Alfredo",
-      "abordados": 5,
+      "abordados": 6,
       "responderam": 2,
       "avancaram": 1,
       "fila": 3
     },
     {
+      "cidade": "Bom Jardim",
+      "abordados": 4,
+      "responderam": 1,
+      "avancaram": 1,
+      "fila": 3
+    },
+    {
       "cidade": "Orobó",
-      "abordados": 3,
+      "abordados": 4,
       "responderam": 1,
       "avancaram": 0,
       "fila": 0
     },
     {
-      "cidade": "Bom Jardim",
-      "abordados": 2,
+      "cidade": "Glória do Goitá",
+      "abordados": 3,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 1
+      "fila": 0
     },
     {
       "cidade": "Cumaru",
       "abordados": 1,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 2
-    },
-    {
-      "cidade": "Glória do Goitá",
-      "abordados": 1,
-      "responderam": 0,
-      "avancaram": 0,
-      "fila": 1
+      "fila": 0
     },
     {
       "cidade": "Lagoa de Itaenga",
       "abordados": 0,
       "responderam": 0,
       "avancaram": 0,
-      "fila": 4
+      "fila": 2
     }
   ],
   "teste_ab": [
     {
       "variante": "base",
-      "abordados": 14,
+      "abordados": 22,
       "respostas_humanas": 2,
       "avancos": 2
     },
@@ -159,9 +164,9 @@
     },
     {
       "variante": "B",
-      "abordados": 26,
-      "respostas_humanas": 9,
-      "avancos": 7
+      "abordados": 34,
+      "respostas_humanas": 12,
+      "avancos": 10
     },
     {
       "variante": "C",
@@ -171,8 +176,8 @@
     }
   ],
   "fila_por_porte": {
-    "ME": 18,
-    "EPP": 2
+    "ME": 12,
+    "EPP": 8
   },
   "meta_andamento": {
     "periodo_inicio": "2026-12-14",
@@ -183,19 +188,19 @@
     "meta_conversao_pct": 3.0,
     "meta_viradas_mei_me": 10,
     "ritmo_planejado_total_ciclo": 1139,
-    "dia_referencia": "2026-12-22",
-    "abordagens_feitas": 74,
-    "abordagens_esperadas_ate_referencia": 69,
-    "pct_do_esperado": 107.2,
-    "pct_da_meta_trimestral": 6.2,
+    "dia_referencia": "2026-12-23",
+    "abordagens_feitas": 90,
+    "abordagens_esperadas_ate_referencia": 79,
+    "pct_do_esperado": 113.9,
+    "pct_da_meta_trimestral": 7.5,
     "situacao_abordagens": "acima do ritmo",
     "clientes_fechados": 0,
     "pct_meta_clientes": 0.0,
     "conversao_real_pct": 0.0,
     "cota_dia_referencia": 10,
     "feitas_dia_referencia": 16,
-    "projecao_abordagens_fim_ciclo": 1144,
-    "projecao_pct_da_meta": 95.3,
+    "projecao_abordagens_fim_ciclo": 1150,
+    "projecao_pct_da_meta": 95.8,
     "projecao_atinge_meta_em": null
   },
   "ritmo": [
@@ -253,15 +258,15 @@
       "real": 16,
       "acum_plano": 69,
       "acum_real": 74,
-      "situacao": "referencia"
+      "situacao": "passado"
     },
     {
       "data": "2026-12-23",
       "plano": 10,
-      "real": null,
+      "real": 16,
       "acum_plano": 79,
-      "acum_real": null,
-      "situacao": "futuro"
+      "acum_real": 90,
+      "situacao": "referencia"
     },
     {
       "data": "2026-12-28",
@@ -694,45 +699,45 @@
       "perfil": 1987,
       "excluidas_clientes": 1,
       "disponiveis": 1986,
-      "abordadas": 10,
-      "fila": 1,
-      "restam": 1975
+      "abordadas": 18,
+      "fila": 5,
+      "restam": 1963
     },
     {
       "cidade": "Limoeiro",
       "perfil": 1762,
       "excluidas_clientes": 4,
       "disponiveis": 1758,
-      "abordadas": 18,
-      "fila": 5,
-      "restam": 1735
+      "abordadas": 20,
+      "fila": 4,
+      "restam": 1734
     },
     {
       "cidade": "Bom Jardim",
       "perfil": 517,
       "excluidas_clientes": 0,
       "disponiveis": 517,
-      "abordadas": 2,
-      "fila": 1,
-      "restam": 514
+      "abordadas": 4,
+      "fila": 3,
+      "restam": 510
     },
     {
       "cidade": "João Alfredo",
       "perfil": 468,
       "excluidas_clientes": 1,
       "disponiveis": 467,
-      "abordadas": 5,
+      "abordadas": 6,
       "fila": 3,
-      "restam": 459
+      "restam": 458
     },
     {
       "cidade": "Glória do Goitá",
       "perfil": 432,
       "excluidas_clientes": 1,
       "disponiveis": 431,
-      "abordadas": 1,
-      "fila": 1,
-      "restam": 429
+      "abordadas": 3,
+      "fila": 0,
+      "restam": 428
     },
     {
       "cidade": "Feira Nova",
@@ -748,9 +753,9 @@
       "perfil": 337,
       "excluidas_clientes": 0,
       "disponiveis": 337,
-      "abordadas": 3,
+      "abordadas": 4,
       "fila": 0,
-      "restam": 334
+      "restam": 333
     },
     {
       "cidade": "Lagoa de Itaenga",
@@ -758,8 +763,8 @@
       "excluidas_clientes": 0,
       "disponiveis": 295,
       "abordadas": 0,
-      "fila": 4,
-      "restam": 291
+      "fila": 2,
+      "restam": 293
     },
     {
       "cidade": "Passira",
@@ -776,8 +781,8 @@
       "excluidas_clientes": 3,
       "disponiveis": 142,
       "abordadas": 1,
-      "fila": 2,
-      "restam": 139
+      "fila": 0,
+      "restam": 141
     },
     {
       "cidade": "Salgadinho",
