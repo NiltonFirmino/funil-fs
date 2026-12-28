@@ -1,6 +1,6 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "28/12/2026 18:30 (horário de Recife, UTC-3)",
+  "atualizado_em": "28/12/2026 18:32 (horário de Recife, UTC-3)",
   "totais": {
     "abordagens": 123,
     "respostas_humanas": 26,
@@ -818,5 +818,37 @@
       "fila": 0,
       "restam": 50
     }
-  ]
+  ],
+  "followup_esfriados": {
+    "total_na_fila": 17,
+    "enviados": {
+      "total": 12,
+      "hoje": 12,
+      "hoje_data": "2026-12-28",
+      "tentativa_1": 12,
+      "tentativa_2": 0,
+      "outras_tentativas": 0,
+      "sem_data": 0
+    },
+    "leads_com_ao_menos_1_tentativa": 12,
+    "leads_que_responderam_apos_followup": 2,
+    "taxa_resposta_pct": 16.7,
+    "status_fila": {
+      "pendentes": 4,
+      "aguardando_retorno": 10,
+      "responderam_apos_followup": 1,
+      "perdidos_por_recusa_apos_followup": 1,
+      "perdidos_por_esfriar": 0,
+      "responderam_antes_do_envio": 1
+    },
+    "por_dia": [
+      {
+        "data": "2026-12-28",
+        "tentativa_1": 12,
+        "tentativa_2": 0,
+        "outras_tentativas": 0,
+        "total": 12
+      }
+    ]
+  }
 }
