@@ -1,6 +1,6 @@
 {
   "titulo": "Funil comercial FS: acompanhamento",
-  "atualizado_em": "29/12/2026 18:37 (horário de Recife, UTC-3)",
+  "atualizado_em": "29/12/2026 18:43 (horário de Recife, UTC-3)",
   "totais": {
     "abordagens": 144,
     "respostas_humanas": 34,
@@ -9,7 +9,8 @@
     "fechados": 0,
     "fila": 20,
     "pulados_sem_whatsapp": 6,
-    "avancaram": 30
+    "avancaram": 30,
+    "clientes_quentes": 1
   },
   "por_dia": [
     {
